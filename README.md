@@ -8,7 +8,8 @@
 - NEW: Built-in Study Notes & Video Classes section with 9 beginner lessons across BGE, English grammar, computer basics, BCS foundation, and research skills
 - Each built-in lesson includes easy notes, a topic-specific YouTube video search, two MCQs with instant feedback, completion tracking, and a personal notes box
 - Daily checklist, notes and local progress tracking
-- Jobs and scholarship starting links
+- NEW: Automatic job and scholarship headline feed via GitHub Actions (every 12 hours, plus manual run)
+- Jobs and scholarship official starting links
 - Quran reading schedule and daily Islamic learning items
 - PWA manifest and service worker for basic offline app-shell caching
 
@@ -28,3 +29,11 @@ For a quick preview, open `index.html`. Some PWA/offline features require HTTPS 
 - Always prioritize your university course outline, teachers' instructions, and prescribed BGE textbooks. For BCS, the latest BPSC circular and syllabus are authoritative.
 - Progress and notes are stored in this browser only and do not sync across devices.
 - Quran schedule is a sample reading plan, not a complete translation. Hadith items are short learning notes; consult trusted scholars for specific religious rulings.
+
+
+## Automatic job & scholarship updates
+- The GitHub Actions workflow at `.github/workflows/update-news.yml` runs every 12 hours and can also be started manually from the repository's Actions tab.
+- `scripts/update_news.py` collects headline links from Google News RSS search feeds and writes `updates.json`; the Career page displays the latest collected items.
+- After uploading these files, open GitHub repository → Settings → Actions → General → Workflow permissions. Choose **Read and write permissions** and save. (The workflow also declares `contents: write`.)
+- Then open Actions → **Update jobs and scholarships** → Run workflow to test the first update. Ensure GitHub Pages deploys the changed `updates.json`.
+- This is an RSS headline aggregator, not an official verification service. Results may be irrelevant or incomplete. Always open the original employer/university/scholarship notice to verify eligibility, deadline and funding. It does not send phone push notifications.
