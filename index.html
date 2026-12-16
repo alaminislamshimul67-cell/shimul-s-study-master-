@@ -1,26 +1,94 @@
 <!doctype html>
 <html lang="bn">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10243f">
-  <meta name="description" content="BGE, BCS, computer skills, career, scholarships and daily learning planner">
-  <link rel="manifest" href="manifest.json">
-  <link rel="stylesheet" href="style.css">
-  <title>Study & Career Companion</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHIMUL | Medical Biotechnology & Bioinformatics</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
-  <div><div class="eyebrow">YOUR PERSONAL LEARNING SPACE</div><h1>Study & Career Companion</h1><p id="tagline">BGE • BCS • Skills • Scholarship • Daily Learning</p></div>
-  <div class="actions">
-    <button id="langBtn" class="ghost" aria-label="Change language">বাংলা / EN</button>
-    <button id="themeBtn" class="ghost" aria-label="Change theme">☀️ / 🌙</button>
-  </div>
+  <a class="brand" href="#">SHIMUL <span>LEARNING CENTER</span></a>
+  <button id="theme" class="ghost">☀ / ☾</button>
 </header>
-<nav id="nav" class="nav"></nav>
-<main id="app" class="container"></main>
-<footer>Made as a personal learning planner • Verify official notices before applying.</footer>
-<script src="app.js"></script>
-<script src="lessons.js"></script>
-</body>
-</html>
+<main>
+<section class="hero">
+  <p class="eyebrow">BGE • MEDICAL BIOTECHNOLOGY • BIOINFORMATICS</p>
+  <h1>শূন্য থেকে Research Scientist হওয়ার শেখার পথ</h1>
+  <p>ভিডিও, ফ্রি কোর্স, সহজ নোট, বই, অনুশীলন ও সাপ্তাহিক পরিকল্পনা—এক জায়গায়।</p>
+  <div class="chips"><span>বাংলা + English</span><span>Beginner → Advanced</span><span>Free resources</span></div>
+</section>
+<nav class="tabs" aria-label="Sections">
+  <a href="#roadmap">Roadmap</a><a href="#videos">ভিডিও</a><a href="#courses">কোর্স</a>
+  <a href="#notes">সহজ নোট</a><a href="#books">বই ও রেফারেন্স</a><a href="#practice">Practice</a><a href="#plan">সাপ্তাহিক প্ল্যান</a>
+</nav>
+<section id="roadmap" class="section">
+  <h2>তোমার শেখার Roadmap</h2>
+  <div class="grid">
+    <article class="card"><b>01 · Foundation</b><h3>Biology + Computer Basics</h3><p>Cell, DNA, RNA, protein, genetics, basic statistics, file management ও Excel।</p><small>সময়: ৪–৬ সপ্তাহ</small></article>
+    <article class="card"><b>02 · Programming</b><h3>Python + Data Skills</h3><p>Variables, loops, functions, lists, files, Jupyter Notebook, pandas ও plotting।</p><small>সময়: ৬–৮ সপ্তাহ</small></article>
+    <article class="card"><b>03 · Bioinformatics</b><h3>Sequence & Databases</h3><p>FASTA, NCBI, BLAST, sequence alignment, genes ও protein databases।</p><small>সময়: ৬–৮ সপ্তাহ</small></article>
+    <article class="card"><b>04 · Medical Research</b><h3>Genomics & Disease</h3><p>Human genetics, molecular diagnostics, cancer genomics, pathogen genomics।</p><small>সময়: ৮–১০ সপ্তাহ</small></article>
+    <article class="card"><b>05 · Advanced</b><h3>R, Linux & NGS</h3><p>R basics, command line, RNA-seq concepts, reproducible analysis ও statistics।</p><small>সময়: ধারাবাহিক</small></article>
+    <article class="card"><b>06 · Research</b><h3>Portfolio & Thesis</h3><p>একটি ছোট public-data project, research paper reading, report ও presentation।</p><small>সময়: চলমান</small></article>
+  </div>
+</section>
+<section id="videos" class="section">
+  <h2>YouTube ভিডিও ও Playlist</h2><p class="muted">নির্দিষ্ট ভিডিও বদলে যেতে পারে; নিচের search links থেকে beginner-friendly playlist বেছে নাও।</p>
+  <div class="linkgrid">
+    <a class="resource" href="https://www.youtube.com/results?search_query=biology+for+beginners+cell+DNA+RNA+playlist" target="_blank" rel="noopener"><b>Biology Foundation</b><span>Cell, DNA, RNA ও protein basics</span><em>YouTube-এ দেখো ↗</em></a>
+    <a class="resource" href="https://www.youtube.com/results?search_query=Python+for+beginners+full+course+freeCodeCamp" target="_blank" rel="noopener"><b>Python for Beginners</b><span>একদম শুরু থেকে Python</span><em>YouTube-এ দেখো ↗</em></a>
+    <a class="resource" href="https://www.youtube.com/results?search_query=bioinformatics+for+beginners+BLAST+NCBI" target="_blank" rel="noopener"><b>Bioinformatics Basics</b><span>NCBI, BLAST ও sequence analysis</span><em>YouTube-এ দেখো ↗</em></a>
+    <a class="resource" href="https://www.youtube.com/results?search_query=medical+biotechnology+full+course" target="_blank" rel="noopener"><b>Medical Biotechnology</b><span>Diagnostics, vaccines ও molecular methods</span><em>YouTube-এ দেখো ↗</em></a>
+    <a class="resource" href="https://www.youtube.com/results?search_query=R+programming+for+bioinformatics+beginners" target="_blank" rel="noopener"><b>R for Bioinformatics</b><span>R language ও biological data</span><em>YouTube-এ দেখো ↗</em></a>
+    <a class="resource" href="https://www.youtube.com/results?search_query=RNA+seq+analysis+beginner+tutorial" target="_blank" rel="noopener"><b>RNA-seq Introduction</b><span>Advanced topic—foundation শেষে</span><em>YouTube-এ দেখো ↗</em></a>
+  </div>
+</section>
+<section id="courses" class="section">
+  <h2>ফ্রি Online Courses</h2><div class="linkgrid">
+    <a class="resource" href="https://www.ebi.ac.uk/training/online/" target="_blank" rel="noopener"><b>EMBL-EBI Training</b><span>Bioinformatics ও biological databases</span><em>Course খুলুন ↗</em></a>
+    <a class="resource" href="https://www.freecodecamp.org/learn/" target="_blank" rel="noopener"><b>freeCodeCamp</b><span>Python ও programming fundamentals</span><em>শুরু করুন ↗</em></a>
+    <a class="resource" href="https://www.kaggle.com/learn" target="_blank" rel="noopener"><b>Kaggle Learn</b><span>Python, pandas ও data visualization</span><em>শুরু করুন ↗</em></a>
+    <a class="resource" href="https://www.coursera.org/browse/life-sciences" target="_blank" rel="noopener"><b>Coursera · Life Sciences</b><span>Audit/free access availability varies by course</span><em>কোর্স দেখুন ↗</em></a>
+    <a class="resource" href="https://ocw.mit.edu/search/?q=biology" target="_blank" rel="noopener"><b>MIT OpenCourseWare</b><span>Biology lecture materials</span><em>শিখুন ↗</em></a>
+    <a class="resource" href="https://www.python.org/about/gettingstarted/" target="_blank" rel="noopener"><b>Python Official Guide</b><span>Python-এর official beginner guide</span><em>পড়ুন ↗</em></a>
+  </div>
+</section>
+<section id="notes" class="section">
+  <h2>সহজ বাংলায় Quick Notes</h2>
+  <div class="grid">
+    <article class="card"><h3>১. Bioinformatics কী?</h3><p>Biology-এর তথ্য কম্পিউটার ও গণিতের সাহায্যে সংরক্ষণ, বিশ্লেষণ ও বোঝার পদ্ধতিই Bioinformatics। উদাহরণ: DNA sequence তুলনা করে কাছাকাছি gene বা organism খুঁজে দেখা।</p></article>
+    <article class="card"><h3>২. DNA, RNA, Protein</h3><p>DNA-তে বংশগত তথ্য থাকে। RNA সেই তথ্য ব্যবহারে সাহায্য করে। Protein কোষের গঠন ও কাজের বড় অংশ সম্পন্ন করে। সহজ ধারা: DNA → RNA → Protein।</p></article>
+    <article class="card"><h3>৩. FASTA Format</h3><p>FASTA হলো biological sequence রাখার সাধারণ text format। প্রথম লাইনে &gt; দিয়ে sequence-এর পরিচয় লেখা হয়; পরের লাইনে A, T, G, C বা amino-acid letters থাকে।</p></article>
+    <article class="card"><h3>৪. BLAST কী?</h3><p>BLAST একটি tool, যা তোমার দেওয়া DNA বা protein sequence-এর সঙ্গে database-এর sequence মিলিয়ে কাছাকাছি match খুঁজে দেয়। ফলাফল বুঝতে identity, coverage ও E-value একসঙ্গে দেখতে হয়।</p></article>
+    <article class="card"><h3>৫. Genomics কী?</h3><p>একটি জীবের সম্পূর্ণ genetic material বা genome নিয়ে অধ্যয়নকে Genomics বলে। Medical research-এ রোগের সঙ্গে সম্পর্কিত genetic variation বোঝার কাজে লাগে।</p></article>
+    <article class="card"><h3>৬. Medical Biotechnology</h3><p>রোগ নির্ণয়, প্রতিরোধ ও চিকিৎসা উন্নত করতে জীববিজ্ঞানভিত্তিক প্রযুক্তির ব্যবহার। উদাহরণ: molecular diagnostics, vaccine research ও therapeutic proteins।</p></article>
+  </div>
+  <p class="note">নোট: এগুলো শুরুর সংক্ষিপ্ত ধারণা; পরীক্ষার পাঠ্যবই ও শিক্ষক-নির্দেশিত উপকরণের বিকল্প নয়।</p>
+</section>
+<section id="books" class="section">
+  <h2>বই ও Reference Websites</h2><div class="linkgrid">
+    <a class="resource" href="https://openstax.org/subjects/science" target="_blank" rel="noopener"><b>OpenStax</b><span>Free, openly licensed science textbooks</span><em>বই দেখুন ↗</em></a>
+    <a class="resource" href="https://www.ncbi.nlm.nih.gov/books/" target="_blank" rel="noopener"><b>NCBI Bookshelf</b><span>Biomedical ও life-science books</span><em>পড়ুন ↗</em></a>
+    <a class="resource" href="https://www.ncbi.nlm.nih.gov/" target="_blank" rel="noopener"><b>NCBI</b><span>PubMed, Gene, nucleotide ও protein data</span><em>খুলুন ↗</em></a>
+    <a class="resource" href="https://www.ensembl.org/" target="_blank" rel="noopener"><b>Ensembl</b><span>Genome browser ও gene information</span><em>খুলুন ↗</em></a>
+    <a class="resource" href="https://www.uniprot.org/" target="_blank" rel="noopener"><b>UniProt</b><span>Protein sequence ও function database</span><em>খুলুন ↗</em></a>
+    <a class="resource" href="https://rosalind.info/problems/locations/" target="_blank" rel="noopener"><b>Rosalind</b><span>Bioinformatics problem-solving practice</span><em>অনুশীলন ↗</em></a>
+  </div>
+</section>
+<section id="practice" class="section">
+  <h2>Practice Checklist</h2><p class="muted">তোমার browser-এ এই checklist-এর progress সংরক্ষিত থাকবে।</p>
+  <div id="tasks" class="tasks"></div>
+</section>
+<section id="plan" class="section">
+  <h2>প্রথম ৪ সপ্তাহের Study Plan</h2>
+  <div class="tablewrap"><table><thead><tr><th>সপ্তাহ</th><th>কী শিখবে</th><th>কাজ</th></tr></thead><tbody>
+  <tr><td>১</td><td>Cell, DNA, RNA, protein</td><td>নিজের ভাষায় ১ পৃষ্ঠার নোট</td></tr>
+  <tr><td>২</td><td>Python basics</td><td>প্রতিদিন ৩টি ছোট coding problem</td></tr>
+  <tr><td>৩</td><td>FASTA ও NCBI</td><td>একটি public sequence খুঁজে FASTA পড়া</td></tr>
+  <tr><td>৪</td><td>BLAST ও sequence similarity</td><td>শিক্ষামূলক sequence দিয়ে BLAST result বোঝা</td></tr>
+  </tbody></table></div>
+  <p class="note">প্রতিদিন ৪৫–৬০ মিনিট যথেষ্ট। আগে Biology foundation, তারপর coding ও bioinformatics একসঙ্গে এগোবে।</p>
+</section>
+<footer>SHIMUL · Study & Career Companion · Learning resources may change; check course access and licensing.</footer>
+</main><script src="app.js"></script>
+</body></html>
