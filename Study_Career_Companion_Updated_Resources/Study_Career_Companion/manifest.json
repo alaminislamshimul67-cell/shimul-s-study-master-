@@ -1,0 +1,9 @@
+{
+  "name": "Study & Career Companion",
+  "short_name": "StudyCompanion",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1422",
+  "theme_color": "#10243f",
+  "description": "BGE, BCS, computer skills, scholarships and daily learning"
+}
