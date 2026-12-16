@@ -15,3 +15,6 @@ input[type=text],select{width:100%;padding:11px;border-radius:9px;border:1px sol
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}.notice{border-left:4px solid #d49a2a;padding:10px 13px;background:var(--accent2);border-radius:8px}
 footer{text-align:center;color:var(--muted);padding:24px;font-size:13px}
 @media(max-width:600px){.top{align-items:flex-start;flex-direction:column}.nav{top:0}.container{margin-top:14px}.hero{padding:19px}}
+
+.tablewrap{overflow-x:auto;width:100%}.tablewrap table{width:100%;border-collapse:collapse;min-width:560px}.tablewrap th,.tablewrap td{padding:10px;border-bottom:1px solid var(--border,#d8dee8);text-align:left;vertical-align:top}.tablewrap th{font-weight:700}.linklist a{display:block;padding:12px;margin:8px 0;border:1px solid var(--border,#d8dee8);border-radius:12px;text-decoration:none;color:inherit}.linklist a:hover{border-color:var(--accent,#3977c8)}.linklist .muted{opacity:.78}
+.lesson-note{line-height:1.8;font-size:16px}.lesson-note h4{margin:18px 0 6px;color:var(--accent)}.lesson-note li{margin:7px 0}.quizq{padding:14px 0;border-bottom:1px solid var(--line)}.quizq:last-child{border-bottom:0}#lessonMemo{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit}
